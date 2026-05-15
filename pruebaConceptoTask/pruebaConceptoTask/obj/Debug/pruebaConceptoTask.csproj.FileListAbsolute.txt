@@ -1,0 +1,8 @@
+C:\Users\HP\Documents\Tareas Progra lll\Task y threads\pruebaConceptoTask\pruebaConceptoTask\bin\Debug\pruebaConceptoTask.exe.config
+C:\Users\HP\Documents\Tareas Progra lll\Task y threads\pruebaConceptoTask\pruebaConceptoTask\bin\Debug\pruebaConceptoTask.exe
+C:\Users\HP\Documents\Tareas Progra lll\Task y threads\pruebaConceptoTask\pruebaConceptoTask\bin\Debug\pruebaConceptoTask.pdb
+C:\Users\HP\Documents\Tareas Progra lll\Task y threads\pruebaConceptoTask\pruebaConceptoTask\obj\Debug\pruebaConceptoTask.csproj.AssemblyReference.cache
+C:\Users\HP\Documents\Tareas Progra lll\Task y threads\pruebaConceptoTask\pruebaConceptoTask\obj\Debug\pruebaConceptoTask.csproj.CoreCompileInputs.cache
+C:\Users\HP\Documents\Tareas Progra lll\Task y threads\pruebaConceptoTask\pruebaConceptoTask\obj\Debug\pruebaConceptoTask.exe
+C:\Users\HP\Documents\Tareas Progra lll\Task y threads\pruebaConceptoTask\pruebaConceptoTask\obj\Debug\pruebaConceptoTask.pdb
+C:\Users\HP\Documents\Tareas Progra lll\Task y threads\pruebaConceptoTask\pruebaConceptoTask\obj\Debug\pruebaConceptoTask.exe.config
